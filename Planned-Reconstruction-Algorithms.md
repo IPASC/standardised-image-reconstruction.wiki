@@ -1,6 +1,6 @@
 | Algorithm name | Reference | Contact Person (for implementation) | Status |
 | --- | --- | --- | --- |
-| Back-projection | TODO | Janek Gröhl | Done |
+| Back-projection | [Xu and Wang, 2003](https://authors.library.caltech.edu/67913/1/PhysRevE.71.016706.pdf)| Janek Gröhl | Done |
 | fnumber back-projection | TODO | François Varray | Done |
 | pDAS back-projection | TODO | François Varray | Done |
 | SCF back-projection | TODO | François Varray | Done |
