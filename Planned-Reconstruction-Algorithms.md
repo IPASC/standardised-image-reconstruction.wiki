@@ -11,9 +11,9 @@
 | FFT-based reconstruction | TODO | Jenni Poimala | Planned |
 | Time reversal | Ben Cox | TODO | Planned |
 | SLSC back-projection | TODO | ? (Muyinatu Bell) | Planned |
-| Minimum Variance Beamforming | TODO | ? | Planned|
-| Eigenspace Minimum Variance Beamforming | TODO | ? | Planned|
-| SCF DMAS | TODO | ? | Planned |
-| PCF DMAS | TODO | ? | Planned |
-| Double-stage DMAS | TODO | ? | Planned |
-| p-th root DMAS | TODO | ? | Planned |
+| Minimum Variance Beamforming | TODO | ? | Backlog |
+| Eigenspace Minimum Variance Beamforming | TODO | ? | Backlog |
+| SCF DMAS | TODO | ? | Backlog |
+| PCF DMAS | TODO | ? | Backlog |
+| Double-stage DMAS | TODO | ? | Backlog |
+| p-th root DMAS | TODO | ? | Backlog |
