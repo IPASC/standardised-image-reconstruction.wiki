@@ -8,7 +8,7 @@
 | Delay Multiply and Sum | TODO | Kris Dreher | Started |
 | signed Delay Multiply and Sum | TODO | Kris Dreher | Started |
 | FFT-based reconstruction | TODO | Mengjie Shi | Started |
-| FFT-based reconstruction | TODO | Jenni Poimala | Planned |
+| FFT-based reconstruction | TODO | Jenni Poimala | Started |
 | Time reversal | TODO | Ben Cox | Planned |
 | SLSC back-projection | TODO | ? (Muyinatu Bell) | Planned |
 | Minimum Variance Beamforming | TODO | ? | Backlog |
